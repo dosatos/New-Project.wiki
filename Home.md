@@ -1,5 +1,3 @@
-P1 -- revise GDD
-
 ##Objective:
 This is a endless scroller game where a player plays for a Fisherman which should make the catch as much as he can. The player is pressing on right and left halves of the screen to lower and raise hook correspondingly. Yet once a player caught a fish, the hook automatically goes up collecting other fishes if any on the way. The deeper a fish dwells the more points a players gets for the fish.
 
