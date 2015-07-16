@@ -42,13 +42,13 @@ It is a "two-buttons" game where a player should tap on the screen to lower and 
 * Finish with graphics improvement
 * Test the game again
 
-###Week 6 07/31
+###Week 6 07/31:
 * Final burnishing
 * Release
 
-###Week 7 08/07
+###Week 7 08/07:
 * Data analysis services introducing
 * Extra time if needed to polish my game
 
-###Week 7 08/14
+###Week 7 08/14:
 * Extra time if needed to polish my game
